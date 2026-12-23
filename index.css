@@ -10,6 +10,12 @@ nav{
   background-color:#262226;
 }
 
+.navbar-fixed,
+.navbar-fixed nav,
+.navbar-fixed .nav-wrapper{
+  height:56px;
+}
+
 nav  ul li a:hover{
 background-color: #00394d;
 }
@@ -112,7 +118,7 @@ h5{
     padding: 2% 5% 2% 5%;
     min-height:100%;
     color:white;
-    text-align: justiy;
+    text-align: justify;
     font-size: 1.1em;
     }
   #bio img{
@@ -134,31 +140,80 @@ h5{
     padding: 2% 5% 2% 5%;
     min-height:100%;
     color:white;
-    text-align: justiy;
+    text-align: justify;
     font-size: 1.1em;
     }
   #bio .content{
     clear:left;
   }
 #bio img{
-  height:55%;
-  width:55%;
+  height:auto;
+  width:60%;
+  max-width:280px;
+  max-height:none;
   float:none;
-  margin:0% 15% 0% 22%;
+  display:block;
+  margin:1rem auto;
   padding:1%;
+  aspect-ratio:1;
+  object-fit:cover;
   border-radius: 50%;
 }
 
-
 .btn{
-  text-align: center;
-  
-  margin:1%;
-  height: 6vw;
-  width:40vw;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:7rem;
+  width:auto;
+  height:40px;
+  line-height:40px;
+  margin:4px;
+  padding:0 12px;
 }
 #education{
   padding: 5% 8% 10% 8%;
+}
+
+.navbar-fixed{
+  height:96px;
+}
+
+.navbar-fixed nav,
+.navbar-fixed .nav-wrapper{
+  height:96px;
+}
+
+#nav-mobile{
+  width:100%;
+  display:flex;
+  flex-wrap:wrap;
+  margin:0;
+  padding:0;
+}
+
+#nav-mobile li{
+  flex:1 1 25%;
+  min-width:0;
+  text-align:center;
+}
+
+#nav-mobile li a{
+  padding:0 4px;
+  overflow-wrap:anywhere;
+}
+
+.card{
+  margin:12px 4%;
+}
+
+.card-action a,
+.card-content a,
+.card-action a:not(.btn):not(.btn-large):not(.btn-small):not(.btn-floating){
+  display:block;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  word-break:break-word;
 }
 }
 
@@ -169,7 +224,7 @@ h5{
     min-height:100%;
     color:white;
      
-     text-align: justiy;
+     text-align: justify;
      font-size: 14px;
     }
   #bio .content{
@@ -177,31 +232,47 @@ h5{
   }
 
 #bio img{
-  height:30vh;
-  width:50vw;
-  height:60%;
+  height:auto;
   width:60%;
+  max-width:260px;
   float:none;
-  margin:0% 15% 0% 22%;
+  display:block;
+  margin:1rem auto;
+  aspect-ratio:1;
+  object-fit:cover;
 }
 
 
   h4 {
-    padding-top: 28%;
+    padding-top: 1.25rem;
     text-align:center;
-    padding-bottom: 5%;
+    padding-bottom: 1.25rem;
+    margin:0;
   }
 
-  nav  {
-    height: 8em;
+  .navbar-fixed,
+  .navbar-fixed nav,
+  .navbar-fixed .nav-wrapper{
+    height:144px;
+  }
+
+  #nav-mobile{
+    height:144px;
+  }
+
+  #nav-mobile li{
+    flex-basis:33.333%;
   }
 
   .btn{
+    display:inline-flex;
     text-align: center;
-    
-    margin:1%;
-    height:5%;
-    width:80vw;
+    align-items:center;
+    justify-content:center;
+    margin:4px;
+    height:40px;
+    min-width:7rem;
+    width:auto;
   }
 
 
@@ -213,6 +284,32 @@ h5{
 
 html, body{
   height:100%;
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+[id]{
+  scroll-margin-top:56px;
+}
+
+@media screen and (max-width:720px){
+  [id]{
+    scroll-margin-top:96px;
+  }
+}
+
+@media screen and (max-width:500px){
+  [id]{
+    scroll-margin-top:144px;
+  }
 }
 
 .full-height{
@@ -234,6 +331,14 @@ nav ul li.active {
 .btn:hover{
   background-color: #262226;
 
+}
+
+.profile-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  align-items:center;
+  gap:4px;
 }
 
 .background-dark .card .card-action a:not(.btn):not(.btn-large):not(.btn-small):not(.btn-large):not(.btn-floating) {
